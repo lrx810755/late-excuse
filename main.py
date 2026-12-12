@@ -3,6 +3,7 @@
 import os
 
 # The entry line: 93 characters, limit 120.
+# Verified locally: entry.txt matches LINE exactly, no trailing newline.
 # Written by this program to $MAKEFUN_OUTPUT_DIR/entry.txt, no trailing newline.
 LINE = "I followed my GPS through a funeral procession and couldn't overtake a hearse out of respect."
 
